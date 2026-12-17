@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"log"
 
-	"lms-arya-backend/internal/models"
-	"lms-arya-backend/internal/utils"
+	"backend/internal/models"
+	"backend/internal/utils"
 
 	"gorm.io/gorm"
 )

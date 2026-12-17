@@ -4,7 +4,7 @@ import (
 	"errors"
 	"time"
 
-	"lms-arya-backend/internal/models"
+	"backend/internal/models"
 
 	"github.com/golang-jwt/jwt/v5"
 )

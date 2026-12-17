@@ -9,9 +9,9 @@ import (
 	"strings"
 	"time"
 
-	"lms-arya-backend/internal/middleware"
-	"lms-arya-backend/internal/models"
-	"lms-arya-backend/internal/utils"
+	"backend/internal/middleware"
+	"backend/internal/models"
+	"backend/internal/utils"
 
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"

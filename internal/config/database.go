@@ -6,7 +6,7 @@ import (
 	"log"
 	"regexp"
 
-	"lms-arya-backend/internal/models"
+	"backend/internal/models"
 
 	_ "github.com/go-sql-driver/mysql"
 	"gorm.io/driver/mysql"

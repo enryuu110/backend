@@ -4,10 +4,10 @@ import (
 	"net/http"
 	"strings"
 
-	"lms-arya-backend/internal/config"
-	"lms-arya-backend/internal/middleware"
-	"lms-arya-backend/internal/models"
-	"lms-arya-backend/internal/utils"
+	"backend/internal/config"
+	"backend/internal/middleware"
+	"backend/internal/models"
+	"backend/internal/utils"
 
 	"github.com/gin-gonic/gin"
 	"gorm.io/gorm"

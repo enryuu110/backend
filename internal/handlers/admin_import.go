@@ -7,8 +7,8 @@ import (
 	"path/filepath"
 	"strings"
 
-	"lms-arya-backend/internal/models"
-	"lms-arya-backend/internal/utils"
+	"backend/internal/models"
+	"backend/internal/utils"
 
 	"github.com/gin-gonic/gin"
 	"github.com/xuri/excelize/v2"

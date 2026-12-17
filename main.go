@@ -5,12 +5,12 @@ import (
 	"net/http"
 	"os"
 
-	"lms-arya-backend/internal/config"
-	"lms-arya-backend/internal/handlers"
-	"lms-arya-backend/internal/middleware"
-	"lms-arya-backend/internal/models"
-	"lms-arya-backend/internal/seed"
-	"lms-arya-backend/internal/utils"
+	"backend/internal/config"
+	"backend/internal/handlers"
+	"backend/internal/middleware"
+	"backend/internal/models"
+	"backend/internal/seed"
+	"backend/internal/utils"
 
 	"github.com/gin-gonic/gin"
 )

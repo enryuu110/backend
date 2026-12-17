@@ -3,7 +3,7 @@ package utils
 import (
 	"testing"
 
-	"lms-arya-backend/internal/models"
+	"backend/internal/models"
 )
 
 func TestHashAndCheckPassword(t *testing.T) {
